@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "valumonicsrd-plugin",
-      "description": "Plugin for Valumonics branded deliverables (format skills via stromy-format MCP) and Dominican Republic government-data intelligence (do-gov-data MCP)",
+      "description": "Plugin for Valumonics branded deliverables (format skills via stromy-format MCP)",
       "version": "0.1.45",
       "author": {
         "name": "Stromy"
